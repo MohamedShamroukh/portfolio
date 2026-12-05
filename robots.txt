@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mohamedshamroukh.github.io/portfolio/sitemap.xml
+Sitemap:
+[https://mohamedshamroukh.github.io/portfolio/sitemap.txt](https://mohamedshamroukh.github.io/portfolio/sitemap.txt)

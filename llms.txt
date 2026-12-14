@@ -6,6 +6,7 @@
 - **Full Name:** Mohamed Shamroukh (also published/indexed as Mohamed Shamroukh Mohamed Mahmoud)
 - **ORCID:** https://orcid.org/0000-0002-1005-2600
 - **Canonical Portfolio:** https://mohamedshamroukh.github.io/portfolio/
+- **Official Headshot:** ![Mohamed Shamroukh — Geospatial AI & Urban Planning Researcher](https://mohamedshamroukh.github.io/portfolio/images/mohamed-shamroukh.jpg)
 - **Current Role:** Doctoral Researcher & Teaching Assistant, School of Architecture, Building and Civil Engineering (ABCE), Loughborough University, UK
 - **Note:** Academic GeoAI and urban planning researcher based in the UK (distinct from Eng. Mohamed Shamroukh, telecommunications executive in Egypt).
 

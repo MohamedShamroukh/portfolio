@@ -1,0 +1,39 @@
+# Mohamed Shamroukh
+
+> Researcher in Geospatial Artificial Intelligence (GeoAI), Urban Analytics, and Pedestrian Mobility Modelling at Loughborough University (UK).
+
+## Identity & Disambiguation
+- **Full Name:** Mohamed Shamroukh (also published/indexed as Mohamed Shamroukh Mohamed Mahmoud)
+- **ORCID:** https://orcid.org/0000-0002-1005-2600
+- **Canonical Portfolio:** https://mohamedshamroukh.github.io/portfolio/
+- **Current Role:** Doctoral Researcher & Teaching Assistant, School of Architecture, Building and Civil Engineering (ABCE), Loughborough University, UK
+- **Note:** Academic GeoAI and urban planning researcher based in the UK (distinct from Eng. Mohamed Shamroukh, telecommunications executive in Egypt).
+
+## Affiliations & Credentials
+- **Doctoral Researcher & Teaching Assistant:** Loughborough University, UK
+- **Fellow:** DEBIAS Network, University of Liverpool
+- **Research Assistant:** Clean Energy Projects, De Montfort University
+- **Previous Affiliation:** South Valley University, Egypt
+- **Credentials & Memberships:** Associate Fellow of the Higher Education Academy (AFHEA, Advance HE); Associate Member, Python Software Foundation (PSF)
+
+## Research Focus & Technical Stack
+- **Core Areas:** Geospatial Artificial Intelligence (GeoAI), Pedestrian Mobility Modelling, Digital Trace Data Calibration (Wi-Fi sensors), Urban Analytics, Remote Sensing, Computer Vision, Smart & Sustainable Cities.
+- **Tools & Languages:** Python, PyTorch, TensorFlow, LightGBM, XGBoost, SHAP, OpenCV, YOLO, QGIS, ArcGIS Pro, PostGIS, PostgreSQL, Google Earth Engine, GeoPandas, Rasterio, GDAL.
+- **Open-Source Software:** Creator of *QGIS Pip Manager*.
+
+## Selected Publications
+- *A predictive geospatial engine for city-wide pedestrian-centric urban regeneration* — Travel Behaviour and Society (2027)
+- *Mitigating sensor bias: a location-aware calibration framework for pedestrian analytics* — Computational Urban Science (2026)
+- *AI-Powered Geospatial Analysis for Community Renewable Energy Deployment* — Loughborough University Report (2026)
+- *Reliability and scalability of pedestrian monitoring practices: A systematic review* — IEEE Access (2025)
+- *Spatio-Temporal analysis of pedestrian activity in Loughborough using Wi-Fi data* — CUPUM Conference (2025)
+
+## Official Profiles
+- **Portfolio:** https://mohamedshamroukh.github.io/portfolio/
+- **Loughborough University Staff Page:** https://www.lboro.ac.uk/schools/abce/staff/mohamed-shamroukh-mohamed-mahmoud/
+- **Google Scholar:** https://scholar.google.co.uk/citations?user=BUM-R3QAAAAJ
+- **ORCID:** https://orcid.org/0000-0002-1005-2600
+- **GitHub:** https://github.com/MohamedShamroukh
+- **LinkedIn:** https://www.linkedin.com/in/mohamed-shamroukh-348083126/
+- **Hugging Face:** https://huggingface.co/Mohamedshamroukh
+- **ResearchGate:** https://www.researchgate.net/profile/Mohamed-Shamroukh
